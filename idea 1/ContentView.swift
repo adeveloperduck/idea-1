@@ -8,7 +8,6 @@
 import SwiftUI
 
 struct ContentView: View {
-    @State var darkmode = false
     @State var counter = 0
     
     
@@ -18,6 +17,7 @@ struct ContentView: View {
             Button("click") {
                 counter += 1
             }
+            
             Button("reset") {
                 counter = 0
             }
